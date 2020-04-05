@@ -1,4 +1,4 @@
-## Playlist Page
+## Home/Playlist Page
 This page only lists playlists, not videos
 
 ### Terminologies
@@ -11,3 +11,9 @@ This page contains the current video (based on pageContext) in a video player, a
 ### Terminologies
 * Pin/unpin playlist: Upon pinning the playlist, the user should be able to expect to see this playlist as the first playlist being listed on Playlist Page. Unpinning will simply undo this.
 * Donation method: A written instruction of how to easily donate to the playlist source directly
+
+## Live Talks Page
+This page lists upcoming live talks as compiled by MUIS here: https://docs.google.com/spreadsheets/d/1nO1QgB_1FEp-ilYZmNiA8nUvODp7S0E-_8IJVxeCm64/edit#gid=1909209122
+
+## Donation Listing Page
+This page lists all the mosque donation methods as compiled by tabungmasjidsg.com. We are verifying the source with MUIS.
