@@ -3,7 +3,7 @@ This page only lists playlists, not videos
 
 ### Terminologies
 * Playlist: The series name for a group of related videos
-* Category: From a set list of categories - tagged to each playlist (e.g. "short", "quran", "reminder")
+* tag: From a set list of categories - tagged to each playlist (e.g. "short", "quran", "reminder")
 
 ## 2. Watch Page
 This page contains the current video (based on pageContext) in a video player, along with a list of other videos in that playlist (based on pageContext). It also displays a donation method to the video source, as well as an option for users to pin or unpin the playlist.
